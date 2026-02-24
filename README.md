@@ -33,11 +33,15 @@
 
 ## 📌 Featured Projects
 
-🚚 Delivery Route Optimisation (Excel)  
-🌦️ Weather Dashboard (Power BI)  
-📊 Sales Performance Dashboard  
-📦 Inventory Analysis  
-📈 Customer Insights Dashboard  
+🚚 [Delivery Route Optimisation (Excel)](https://github.com/your-github-username/delivery-route-optimisation)
+
+🌦️ [Weather Dashboard (Power BI)](https://github.com/your-github-username/weather-dashboard)
+
+📊 [Sales Performance Dashboard](https://github.com/your-github-username/sales-performance-dashboard)
+
+📦 [Inventory Analysis](https://github.com/your-github-username/inventory-analysis)
+
+📈 [Customer Insights Dashboard](https://github.com/your-github-username/customer-insights-dashboard)
 
 ---
 
